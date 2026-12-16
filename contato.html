@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="fotos/pngwing.com (8).png" type="image/x-icon">
+    <title>Cocacola contato</title>
+
+    <link rel="stylesheet" href="contato.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="logo.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <!-- LOGO -->
+        <a href="index.html">
+            <img src="fotos/logo.png" alt="logo" class="logo">
+        </a>
+
+        <!-- MENU DE NAVEGAÇÃO -->
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prodocts.html" target="_blank">Products</a></li>
+                <li><a href="contato.html">Contact</a></li>
+                <li><a href="#">Newsletter</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- FORMULÁRIO DE CONTACTO -->
+    <div class="container">
+
+        <h1>Contact</h1>
+
+        <form action="https://formsubmit.co/allanmuchine40@gmail.com" method="POST">
+
+            <!-- NOME -->
+            <input
+                type="text"
+                name="name"
+                placeholder="Name"
+                required
+            >
+
+            <!-- EMAIL DO VISITANTE -->
+            <input
+                type="email"
+                name="email"
+                placeholder="Email"
+                required
+            >
+
+            <!-- MENSAGEM -->
+            <textarea
+                name="message"
+                placeholder="Write Your message"
+                required
+            ></textarea>
+
+            <!-- ASSUNTO DO EMAIL -->
+            <input
+                type="hidden"
+                name="_subject"
+                value="Nova mensagem do site Coca-Cola"
+            >
+
+            <!-- BOTÃO DE ENVIO -->
+            <button type="submit">Send</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
